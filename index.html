@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>UniConnect</title>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.jpg" alt="جامعه الرازي">
+        <span>جامعه الرازي </span></div>
+    <input type="search" placeholder="بحث...">
+    <div>
+        <button onclick="openModal('login')">تسجيل الدخول</button>
+        <button onclick="openModal('signup')">إنشاء حساب</button>
+        <button onclick="welcom('in')"></button>
+    </div>
+</header>
+
+<nav>
+<ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="announcements.html">الإعلانات</a></li>
+    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+    <li><a href="services.html">الخدمات</a></li>
+    <li><a href="contact.html">التواصل</a></li>
+</ul>
+</nav>
+
+<div class="container">
+    <div class="slider">
+        <img src="slider.jpg"  alt="alrazy">
+    </div>
+    <div class="card">
+        <h2>منصة خدمات طلاب الجامعة</h2>
+        <p>
+            منصة إلكترونية تهدف إلى تسهيل وصول الطلاب
+            إلى خدمات الجامعة والإعلانات والتواصل مع الإدارة.
+        </p>
+    </div>
+</div>
+
+<div class="modal" id="login">
+    <div class="modal-content">
+        <h3>تسجيل الدخول</h3>
+        <input type="text" id="login-username" placeholder="اسم المستخدم">
+        <input type="password" id="login-password" placeholder="كلمة المرور">
+        <button onclick="login()">دخول</button>
+        <button onclick="closeModal('login')">إغلاق</button>
+    </div>
+</div>
+
+<div class="modal" id="signup">
+    <div class="modal-content">
+        <h3>إنشاء حساب</h3>
+        <input type="text" placeholder="الاسم">
+        <input type="email" placeholder="البريد الإلكتروني">
+        <input type="password" placeholder="كلمة المرور">
+        <button onclick="welcom('in')">تسجيل</button>
+        <button type="submit" onclick="closeModal('signup')">إغلاق</button>
+    </div>
+</div>
+
+
+<footer>
+    <p>phone: 772753407/p>
+    <p>Email: alrazy@uniconnect.com</p>
+</footer>
+
+</body>
+</html>
